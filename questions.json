@@ -1,0 +1,442 @@
+[
+  {
+    "id": 1,
+    "question": "Dasar negara Indonesia adalah ....",
+    "options": [
+      "UUD 1945",
+      "Pancasila",
+      "Bhinneka Tunggal Ika",
+      "Garuda Indonesia"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 2,
+    "question": "Pancasila terdiri atas .... sila.",
+    "options": [
+      "Tiga",
+      "Empat",
+      "Lima",
+      "Enam"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 3,
+    "question": "Lambang negara Indonesia yang memuat simbol-simbol Pancasila adalah ....",
+    "options": [
+      "Pohon beringin",
+      "Garuda Pancasila",
+      "Bendera Merah Putih",
+      "Peta Indonesia"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 4,
+    "question": "Bunyi sila pertama Pancasila adalah ....",
+    "options": [
+      "Kemanusiaan yang adil dan beradab",
+      "Persatuan Indonesia",
+      "Ketuhanan Yang Maha Esa",
+      "Keadilan sosial bagi seluruh rakyat Indonesia"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 5,
+    "question": "Simbol sila pertama Pancasila adalah ....",
+    "options": [
+      "Bintang",
+      "Rantai",
+      "Pohon beringin",
+      "Kepala banteng"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 6,
+    "question": "Simbol sila kedua Pancasila adalah ....",
+    "options": [
+      "Padi dan kapas",
+      "Rantai",
+      "Bintang",
+      "Kepala banteng"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 7,
+    "question": "Simbol sila ketiga Pancasila adalah ....",
+    "options": [
+      "Pohon beringin",
+      "Bintang",
+      "Rantai",
+      "Padi dan kapas"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 8,
+    "question": "Simbol sila keempat Pancasila adalah ....",
+    "options": [
+      "Kepala banteng",
+      "Pohon beringin",
+      "Rantai",
+      "Bintang"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 9,
+    "question": "Simbol sila kelima Pancasila adalah ....",
+    "options": [
+      "Bintang",
+      "Padi dan kapas",
+      "Kepala banteng",
+      "Rantai"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 10,
+    "question": "Menghormati teman yang sedang beribadah merupakan pengamalan sila ....",
+    "options": [
+      "Pertama",
+      "Kedua",
+      "Ketiga",
+      "Kelima"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 11,
+    "question": "Menolong teman yang mengalami kesulitan merupakan contoh pengamalan sila ....",
+    "options": [
+      "Pertama",
+      "Kedua",
+      "Keempat",
+      "Kelima"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 12,
+    "question": "Mengutamakan persatuan meskipun berbeda suku merupakan pengamalan sila ....",
+    "options": [
+      "Pertama",
+      "Kedua",
+      "Ketiga",
+      "Kelima"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 13,
+    "question": "Memutuskan kegiatan kelas melalui musyawarah sesuai sila ....",
+    "options": [
+      "Kedua",
+      "Ketiga",
+      "Keempat",
+      "Kelima"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 14,
+    "question": "Membagi tugas piket secara adil merupakan contoh pengamalan sila ....",
+    "options": [
+      "Pertama",
+      "Kedua",
+      "Ketiga",
+      "Kelima"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 15,
+    "question": "Tokoh yang menyampaikan pidato tentang dasar negara pada 1 Juni 1945 adalah ....",
+    "options": [
+      "Mohammad Hatta",
+      "Soekarno",
+      "Ki Hajar Dewantara",
+      "Jenderal Sudirman"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 16,
+    "question": "Badan yang membahas persiapan kemerdekaan dan merumuskan dasar negara adalah ....",
+    "options": [
+      "BPUPKI",
+      "KNIP",
+      "VOC",
+      "ASEAN"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 17,
+    "question": "BPUPKI dibentuk pada masa pendudukan ....",
+    "options": [
+      "Belanda",
+      "Inggris",
+      "Jepang",
+      "Portugis"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 18,
+    "question": "Panitia Sembilan menghasilkan rumusan yang dikenal dengan nama ....",
+    "options": [
+      "Sumpah Pemuda",
+      "Piagam Jakarta",
+      "Teks Proklamasi",
+      "Dekret Presiden"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 19,
+    "question": "Pancasila disahkan sebagai dasar negara pada tanggal ....",
+    "options": [
+      "1 Juni 1945",
+      "17 Agustus 1945",
+      "18 Agustus 1945",
+      "20 Mei 1908"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 20,
+    "question": "Lembaga yang mengesahkan UUD 1945 dan Pancasila sebagai dasar negara pada 18 Agustus 1945 adalah ....",
+    "options": [
+      "BPUPKI",
+      "PPKI",
+      "VOC",
+      "DPR"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 21,
+    "question": "Semboyan Bhinneka Tunggal Ika memiliki arti ....",
+    "options": [
+      "Bersatu kita teguh",
+      "Berbeda-beda tetapi tetap satu",
+      "Bersama membangun bangsa",
+      "Maju terus pantang mundur"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 22,
+    "question": "Keberagaman di Indonesia meliputi perbedaan ....",
+    "options": [
+      "Suku, agama, budaya, dan bahasa",
+      "Warna seragam saja",
+      "Jenis permainan saja",
+      "Makanan di kantin saja"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 23,
+    "question": "Sikap yang tepat terhadap teman berbeda agama adalah ....",
+    "options": [
+      "Menjauhinya",
+      "Memaksanya mengikuti agama kita",
+      "Menghormati dan berteman dengannya",
+      "Melarangnya beribadah"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 24,
+    "question": "Ketika teman berbicara menggunakan bahasa daerahnya, sebaiknya kita ....",
+    "options": [
+      "Mengejeknya",
+      "Menghargai dan tidak merendahkan",
+      "Melarangnya berbicara",
+      "Menertawakannya"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 25,
+    "question": "Contoh sikap menjaga persatuan di sekolah adalah ....",
+    "options": [
+      "Memilih teman berdasarkan suku",
+      "Bekerja sama dengan semua teman",
+      "Bertengkar saat bermain",
+      "Tidak mau berbagi tugas"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 26,
+    "question": "Kegiatan membersihkan lingkungan bersama-sama disebut ....",
+    "options": [
+      "Kompetisi",
+      "Gotong royong",
+      "Hukuman",
+      "Perdebatan"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 27,
+    "question": "Dalam musyawarah, setiap peserta sebaiknya ....",
+    "options": [
+      "Memaksakan pendapat",
+      "Mendengarkan pendapat orang lain",
+      "Memotong pembicaraan",
+      "Meninggalkan ruangan"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 28,
+    "question": "Jika keputusan musyawarah sudah disepakati, kita sebaiknya ....",
+    "options": [
+      "Melaksanakannya dengan tanggung jawab",
+      "Menolaknya karena bukan usul kita",
+      "Mengajak teman melanggar",
+      "Mengabaikan keputusan"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 29,
+    "question": "Jika pendapat kita berbeda dengan teman, sikap yang tepat adalah ....",
+    "options": [
+      "Marah",
+      "Menghina",
+      "Menghargai perbedaan pendapat",
+      "Tidak mau bekerja sama"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 30,
+    "question": "Pemilihan ketua kelas sebaiknya dilakukan secara ....",
+    "options": [
+      "Curang",
+      "Adil dan demokratis",
+      "Paksa",
+      "Diam-diam"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 31,
+    "question": "Sesuatu yang harus kita terima atau peroleh disebut ....",
+    "options": [
+      "Kewajiban",
+      "Hak",
+      "Larangan",
+      "Sanksi"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 32,
+    "question": "Sesuatu yang harus kita lakukan dengan penuh tanggung jawab disebut ....",
+    "options": [
+      "Hak",
+      "Hadiah",
+      "Kewajiban",
+      "Keinginan"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 33,
+    "question": "Contoh hak siswa di sekolah adalah ....",
+    "options": [
+      "Mendapat pelajaran",
+      "Merusak meja",
+      "Datang terlambat",
+      "Mengganggu teman"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 34,
+    "question": "Contoh kewajiban siswa di sekolah adalah ....",
+    "options": [
+      "Mendapat nilai",
+      "Menggunakan fasilitas sesuka hati",
+      "Mematuhi tata tertib sekolah",
+      "Meminta hadiah"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 35,
+    "question": "Salah satu aturan di kelas adalah ....",
+    "options": [
+      "Berbicara saat guru menjelaskan",
+      "Membuang sampah sembarangan",
+      "Mengangkat tangan sebelum bertanya",
+      "Berlari di dalam kelas"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 36,
+    "question": "Tujuan adanya aturan di sekolah adalah ....",
+    "options": [
+      "Membatasi semua kegiatan baik",
+      "Menciptakan ketertiban dan keamanan",
+      "Membuat siswa takut belajar",
+      "Menguntungkan satu orang"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 37,
+    "question": "Jika melanggar aturan, kita sebaiknya ....",
+    "options": [
+      "Menyalahkan orang lain",
+      "Mengakui kesalahan dan memperbaikinya",
+      "Mengulangi pelanggaran",
+      "Melarikan diri"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 38,
+    "question": "Contoh tanggung jawab terhadap lingkungan rumah adalah ....",
+    "options": [
+      "Membiarkan sampah berserakan",
+      "Membuang sampah pada tempatnya",
+      "Merusak tanaman",
+      "Mencoret dinding"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 39,
+    "question": "Saat menggunakan fasilitas umum, kita harus ....",
+    "options": [
+      "Menjaga dan menggunakannya dengan tertib",
+      "Mencoret-coret fasilitas",
+      "Merusaknya jika tidak diawasi",
+      "Menguasainya sendiri"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 40,
+    "question": "Manfaat bekerja sama dalam keberagaman adalah ....",
+    "options": [
+      "Menimbulkan permusuhan",
+      "Pekerjaan terasa lebih ringan dan persatuan terjaga",
+      "Membuat kelompok saling menjauh",
+      "Menghilangkan budaya daerah"
+    ],
+    "answer": 1
+  }
+]

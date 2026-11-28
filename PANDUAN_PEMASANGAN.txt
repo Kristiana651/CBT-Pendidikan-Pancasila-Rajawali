@@ -1,0 +1,38 @@
+PANDUAN CBT OFFLINE PENDIDIKAN PANCASILA KELAS 5 SD RAJAWALI
+
+Isi paket:
+- index.html: aplikasi ujian dan Dashboard Guru
+- questions.json: 40 soal pilihan ganda Pendidikan Pancasila
+- manifest.webmanifest dan sw.js: dukungan PWA/offline
+- icons/: ikon aplikasi
+
+PENGATURAN PENTING SEBELUM DIUNGGAH
+Buka index.html dengan editor teks (Notepad), cari baris:
+const EXAM_PIN='202627', TEACHER_PIN='262626'
+Ganti PIN ujian dan PIN guru sesuai kebutuhan, lalu simpan.
+Catatan: karena aplikasi statis dan repositori GitHub bersifat publik, PIN yang ditulis di dalam file dapat dilihat oleh orang yang memahami kode. Jangan gunakan untuk ujian berisiko tinggi.
+
+CARA MENGUNGGAH KE GITHUB
+1. Ekstrak ZIP.
+2. Buka repositori CBT-Pendidikan-Pancasila-Rajawali.
+3. Add file > Upload files.
+4. Unggah isi folder ini (bukan folder induknya): index.html, questions.json, manifest.webmanifest, sw.js, dan folder icons.
+5. Commit changes.
+6. Settings > Pages > Deploy from a branch > main > /(root) > Save.
+7. Tunggu GitHub Pages menerbitkan alamat HTTPS.
+
+CARA PAKAI OFFLINE
+1. Buka alamat GitHub Pages saat perangkat masih terhubung internet.
+2. Tunggu halaman termuat, lalu pilih Install app/Add to Home screen dari menu browser.
+3. Buka aplikasi setidaknya sekali saat online agar berkas tersimpan.
+4. Aktifkan mode pesawat dan uji kembali aplikasi.
+
+DASHBOARD DAN HASIL
+- Siswa mengerjakan ujian pada perangkat masing-masing.
+- Hasil disimpan di browser/perangkat yang digunakan, bukan otomatis terkirim ke guru.
+- Dashboard Guru hanya menampilkan hasil yang tersimpan pada perangkat yang sama.
+- Guru dapat mengekspor CSV atau JSON dari perangkat siswa setelah ujian.
+- Kumpulkan file CSV dari setiap perangkat untuk rekap gabungan di Excel.
+- Jangan hapus data browser sebelum hasil diekspor.
+
+PIN bawaan dalam paket: PIN ujian 202627 dan PIN guru 262626. Ganti sebelum publikasi.
